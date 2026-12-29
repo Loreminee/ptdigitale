@@ -1,0 +1,93 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap');
+.ptd{text-align:left;--ink:#111418;--lime:#C8F031;--grey:#5B6270;--soft:#F3F5EE;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.55;font-size:17px;margin:0;}
+.ptd *{box-sizing:border-box}
+.ptd h1,.ptd h2,.ptd h3{font-family:'Archivo Black',Arial,sans-serif;line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+.ptd p{margin:0 0 14px}
+.ptd .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.ptd .sec{padding:56px 0}
+.ptd .dark{background:var(--ink);color:#fff}
+.ptd .soft{background:var(--soft)}
+.ptd .kick{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--lime);padding:5px 10px;border-radius:4px;margin-bottom:16px}
+.ptd .hero{overflow:hidden}
+.ptd .hero h1{font-size:clamp(30px,5.4vw,52px)}
+.ptd .hero h1 em{font-style:normal;color:var(--lime)}
+.ptd .hero .sub{font-size:19px;color:#D7DBE2;max-width:560px}
+.ptd .grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.ptd .stack{position:relative;height:360px}
+.ptd .stack img{position:absolute;width:215px;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ptd .stack .a{left:34%;top:0;z-index:3;width:240px}
+.ptd .stack .b{left:4%;top:46px;z-index:2;transform:rotate(-6deg)}
+.ptd .stack .c{left:62%;top:58px;z-index:1;transform:rotate(6deg)}
+.ptd .btn{display:inline-block;background:var(--lime);color:var(--ink)!important;font-weight:700;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:8px;border:0;cursor:pointer}
+.ptd .btn:hover{filter:brightness(.95)}
+.ptd .small{font-size:14px;color:var(--grey)}
+.ptd .dark .small{color:#AEB4BF}
+.ptd .ticks{list-style:none;padding:0;margin:18px 0}
+.ptd .ticks li{padding-left:30px;position:relative;margin:0 0 10px}
+.ptd .ticks li:before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--lime)}
+.ptd .ticks li:after{content:"";position:absolute;left:6px;top:9px;width:5px;height:8px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.ptd .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.ptd .card{background:#fff;border:1px solid #E3E6DD;border-radius:12px;padding:22px}
+.ptd .dark .card{background:#1B2027;border-color:#2A313A}
+.ptd .card .n{font-family:'Archivo Black',Arial,sans-serif;font-size:30px;color:var(--ink);background:var(--lime);width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ptd .card h3{font-size:19px}
+.ptd .prod{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;background:#fff;border:1px solid #E3E6DD;border-radius:12px;padding:18px;margin-bottom:16px}
+.ptd .prod img{width:150px;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.ptd .prod h3{font-size:20px;margin-bottom:6px}
+.ptd .tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--ink);color:var(--lime);padding:3px 8px;border-radius:4px;margin-bottom:8px}
+.ptd .chap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.ptd .chap div{background:#1B2027;border:1px solid #2A313A;border-radius:10px;padding:14px 16px;font-size:15px}
+.ptd .chap b{display:block;color:var(--lime);font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.ptd .pages{display:flex;gap:16px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.ptd .pages img{width:200px;border-radius:4px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.ptd .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.ptd .two .card h3{font-size:19px}
+.ptd .no li:before{background:#E8E9E4}
+.ptd .no li:after{border:0;content:"–";top:-1px;left:5px;transform:none;font-weight:700}
+.ptd .price{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:30px;max-width:560px;margin:26px auto 0;text-align:center}
+.ptd .price .big{font-family:'Archivo Black',Arial,sans-serif;font-size:56px;line-height:1;margin:8px 0 4px}
+.ptd .price .ticks{text-align:left;display:inline-block}
+.ptd details{background:#fff;border:1px solid #E3E6DD;border-radius:10px;padding:16px 18px;margin-bottom:10px}
+.ptd summary{font-weight:700;cursor:pointer}
+.ptd details p{margin:10px 0 0}
+.ptd .center{text-align:center}
+.ptd .foot{background:var(--ink);color:#AEB4BF;font-size:13px;padding:28px 0;text-align:center}
+.ptd .foot a{color:#fff}
+@media(max-width:760px){
+.ptd{font-size:16px}
+.ptd .sec{padding:40px 0}
+.ptd .grid2,.ptd .two{grid-template-columns:1fr}
+.ptd .cards,.ptd .chap{grid-template-columns:1fr}
+.ptd .stack{height:290px;margin-top:10px}
+.ptd .stack img{width:160px}.ptd .stack .a{width:180px;left:30%}.ptd .stack .b{left:2%}.ptd .stack .c{left:56%}
+.ptd .prod{grid-template-columns:96px 1fr;gap:14px}.ptd .prod img{width:96px}
+.ptd .pages img{width:44%}
+.ptd .btn{display:block;text-align:center}
+}
+</style><div class="ptd">
+<section class="sec dark hero"><div class="wrap grid2">
+<div>
+<span class="kick">Il tuo ordine è confermato</span>
+<h1>Fai presentare la tua guida da <em>10 email</em> già scritte.</h1>
+<p class="sub">Prima di entrare nella tua area clienti: con il Kit email automatiche hai le email che accolgono chi scarica il tuo omaggio, lo aiutano e presentano la tua guida, anche mentre sei in sala con un cliente.</p>
+</div>
+<div class="center"><img src="https://loreminee.github.io/ptdigitale/img/kit.jpg" alt="Copertina del Kit email automatiche" style="width:260px;max-width:70%;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.45)"></div>
+</div></section>
+<section class="sec"><div class="wrap" style="max-width:900px">
+<h2>Cosa c’è nel kit</h2>
+<div class="cards" style="grid-template-columns:1fr 1fr">
+<div class="card"><div class="n">10</div><h3>Email già scritte</h3><p>Tre sequenze: Benvenuto (4 email per chi scarica l’omaggio), Clienti (3 email per chi compra) e Non ha ancora comprato (3 email).</p></div>
+<div class="card"><div class="n">4</div><h3>Prompt per Claude</h3><p>Uno raccoglie i tuoi dati, uno adatta le email alla tua guida, uno le rilegge con una revisione severa e uno propone oggetti alternativi.</p></div>
+<div class="card"><div class="n">S</div><h3>Systeme.io passo passo</h3><p>Mittente, campagna, pagina dell’omaggio con la casella di consenso, regola della vendita e test completo con la checklist finale.</p></div>
+<div class="card"><div class="n">§</div><h3>Regole su consenso e privacy</h3><p>Una tabella con le regole da rispettare nelle email promozionali e le fonti di legge, aggiornata a dicembre 2026.</p></div>
+</div>
+<p class="small" style="margin-top:18px">Il kit continua la guida che hai appena preso: le email riprendono i testi che scrivi nel Capitolo 8 (pagina di vendita, domande frequenti, recesso). Sono informazioni generali, non una consulenza legale.</p>
+<div class="price">
+<span class="tag">Da aggiungere al tuo ordine</span>
+<h3 style="margin-top:6px">Kit email automatiche (PDF, 23 pagine)</h3>
+<div class="big">37 €</div>
+<p class="small">Pagamento unico. Lo trovi nella stessa area clienti della guida, subito dopo l’acquisto.</p>
+</div>
+</div></section>
+</div>
